@@ -1,0 +1,1 @@
+psql -f "src/example/cleanup.sql"
